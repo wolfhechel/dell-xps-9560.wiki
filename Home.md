@@ -1,0 +1,1 @@
+Gathering tweaks and guides on how to make this laptop not suck with Linux.
